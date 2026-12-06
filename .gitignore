@@ -1,0 +1,10 @@
+# Ficheros de los retos (capturas de red, binarios y comprimidos)
+*.pcap
+*.pcapng
+*.zip
+crackMe
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
